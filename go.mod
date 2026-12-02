@@ -1,0 +1,3 @@
+module github.com/wincus/adventofcode2025
+
+go 1.23.3
